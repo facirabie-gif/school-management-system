@@ -9,3 +9,4 @@ This folder contains planning and design documents for the School Management Sys
 - [Security and Backups](SECURITY_AND_BACKUPS.md) — privacy, security, backup, and recovery baseline.
 
 These documents describe planned behavior. They are not evidence that features have already been implemented.
+ROOT_README_DOCUMENTATION_SECTION.md
