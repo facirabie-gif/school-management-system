@@ -13,11 +13,11 @@ These documents describe planned behavior. They are not evidence that features h
 
 The project is currently in the planning and requirements-validation phase.
 
-- [Project requirements](docs/PROJECT_REQUIREMENTS.md)
-- [System architecture](docs/SYSTEM_ARCHITECTURE.md)
-- [Database design](docs/DATABASE_DESIGN.md)
-- [Roles and permissions](docs/ROLES_AND_PERMISSIONS.md)
-- [Security, privacy, and backups](docs/SECURITY_AND_BACKUPS.md)
+- [Project requirements](PROJECT_REQUIREMENTS.md)
+- [System architecture](SYSTEM_ARCHITECTURE.md)
+- [Database design](DATABASE_DESIGN.md)
+- [Roles and permissions](ROLES_AND_PERMISSIONS.md)
+- [Security, privacy, and backups](ECURITY_AND_BACKUPS.md)
 - [Contributing](CONTRIBUTING.md)
 - [Changelog](CHANGELOG.md)
 
